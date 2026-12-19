@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "bak-footprint")(type "KiCad")(uri "/home/rime/Desktop/kicad-projects/Libraries/bak-footprint.pretty")(options "")(descr ""))
+)
